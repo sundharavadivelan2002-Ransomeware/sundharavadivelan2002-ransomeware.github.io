@@ -1,6 +1,71 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Cybersecurity Portfolio</title>
-<h1>Your Name</h1>
-<p>Aspiring Cybersecurity Analyst</p>
+<title>Sundharavadivelan | Cybersecurity Portfolio</title>
+<style>
+:root{--t:#1d1d1f;--g:#f5f5f7;--s:#6e6e73;--b:#0071e3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:50px}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif;color:var(--t);background:#fff;line-height:1.47;-webkit-font-smoothing:antialiased}
+nav{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;padding:13px;font-size:12px;background:rgba(251,251,253,.8);backdrop-filter:saturate(180%) blur(20px)}
+nav a{color:var(--t);text-decoration:none}
+a{color:var(--b);overflow-wrap:anywhere}
+header,section{padding:96px 22px;text-align:center}
+.wrap{max-width:980px;margin:auto}
+h1{font-size:clamp(34px,8vw,80px);letter-spacing:-.02em;line-height:1.07;overflow-wrap:anywhere}
+header p{font-size:clamp(21px,3vw,28px);color:var(--s);margin:14px 0 28px}
+.btn{display:inline-block;background:var(--b);color:#fff;text-decoration:none;padding:12px 24px;border-radius:980px}
+h2{font-size:clamp(32px,6vw,56px);letter-spacing:-.02em;margin-bottom:40px}
+h3{font-size:22px;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;text-align:left}
+.card{background:#fff;border-radius:22px;padding:30px}
+section{background:#fff}
+#about,#work,#certs,#contact{background:var(--g)}
+#skills .card,#projects .card{background:var(--g)}
+#about p{max-width:720px;margin:0 auto 18px;text-align:left;font-size:19px}
+.item{max-width:720px;margin:0 auto 24px;text-align:left}
+.item span,.tags{color:var(--s);font-size:15px}
+.tags{margin-top:14px}
+ul{padding-left:20px;margin-top:10px}
+footer{text-align:center;padding:30px;font-size:12px;color:var(--s);background:var(--g)}
+</style>
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></nav>
+<header>
+<h1>Sundharavadivelan P</h1>
+<p>Fresher. Cybersecurity and network administration.</p>
+<a class="btn" href="#contact">Get in touch</a>
+</header>
+<section id="about" class=""><div class="wrap">
+<h2>About me</h2>
+<p>I am a 2025 B.Sc. Information Technology graduate from Erode, looking for my first full-time role in cybersecurity or network administration. I like understanding how systems work, how they break and how to protect them.</p><p>During my internship at Unique Academy, I supported more than 50 workstations and servers. I solved operating system crashes and hardware faults, managed Cisco-based networks and took care of backups and recovery plans.</p><p>I work with Linux, Windows Server and macOS. In my projects, I built a segmented network with VLANs and firewall rules, hardened SSH access and set up an Active Directory domain with DNS and DHCP.</p><p>On the security side, I have learned ethical hacking, VAPT and the OWASP Top 10, along with tools such as Nmap, Wireshark, Burp Suite, Metasploit and Splunk.</p><p>I am eager to learn, comfortable troubleshooting step by step and ready to grow with a team that takes security seriously.</p></div></section>
+<section id="skills" class=""><div class="wrap">
+<h2>Skills</h2>
+<div class="grid"><div class="card"><h3>Systems</h3><p>Linux (Ubuntu, Debian, CentOS, Kali), Windows Server 2019/2022, Windows 10/11, macOS, Active Directory, GPO, DNS, DHCP, IIS, FTP, Bash</p></div><div class="card"><h3>Networking</h3><p>Routing and switching, TCP/IP, subnetting, IPv4/IPv6, VLAN, VPN (IPsec, OpenVPN), NAT, Cisco</p></div><div class="card"><h3>Security</h3><p>Ethical hacking, VAPT, OWASP Top 10, firewalls, SSH hardening, Fail2Ban, log auditing, incident response, SIEM basics</p></div><div class="card"><h3>Tools</h3><p>Nmap, Wireshark, Metasploit, Burp Suite, Splunk, Security Onion, Zeek, Wazuh, TheHive</p></div><div class="card"><h3>Hardware</h3><p>Workstation assembly, motherboard diagnostics, RAM and SSD upgrades, BIOS/UEFI</p></div></div>
+</div></section>
+<section id="work" class="alt"><div class="wrap">
+<h2>Experience</h2>
+<div class="item"><h3>Hardware and Network Support Specialist (Internship)</h3><span>Unique Academy, Erode, 2021 to 2025</span><ul><li>Gave Tier 1 and Tier 2 support for 50+ workstations and servers.</li><li>Managed Cisco LAN networks with 99.8% uptime.</li><li>Installed Windows, Linux and macOS, including dual boot.</li><li>Handled hardware diagnostics, backups and recovery plans.</li></ul></div>
+</div></section>
+<section id="projects" class=""><div class="wrap">
+<h2>Projects</h2>
+<div class="grid"><div class="card"><h3>Enterprise network and perimeter security</h3><p>Built a multi-subnet Cisco network with VLANs and ACLs, secured it with iptables and UFW, and hardened SSH.</p><p class="tags">Cisco, VLAN, iptables, SSH</p></div><div class="card"><h3>Active Directory server infrastructure</h3><p>Deployed a Windows Server 2022 domain controller with OUs, GPOs, DHCP, DNS and role-based file sharing.</p><p class="tags">Windows Server, AD, DNS, DHCP</p></div></div>
+</div></section>
+<section id="certs" class="alt"><div class="wrap">
+<h2>Certifications</h2>
+<div class="grid"><div class="card"><h3>Certified Ethical Hacker (CEH)</h3><p>Prompt Infotech, Jun 2026</p></div><div class="card"><h3>Certified Network Administrator (CNA)</h3><p>Prompt Infotech, Jun 2026</p></div><div class="card"><h3>Microsoft Server Administrator</h3><p>Prompt Infotech, Jun 2026</p></div><div class="card"><h3>Certified Linux Administrator (CLA)</h3><p>Prompt Infotech, Jun 2026</p></div><div class="card"><h3>Hardware &amp; Networking Fundamentals</h3><p>Prompt Infotech, Jun 2026</p></div><div class="card"><h3>Network Support and Security</h3><p>Cisco Networking Academy, Jul 2026</p></div><div class="card"><h3>Computer Hardware Basics</h3><p>Cisco Networking Academy, 2024</p></div></div>
+</div></section>
+<section id="edu" class=""><div class="wrap">
+<h2>Education</h2>
+<div class="item"><h3>B.Sc. Information Technology</h3><span>Bharathidasan College of Arts and Science, Erode (Bharathiar University), 2022 to 2025</span></div><p>Languages: English (professional), Tamil (native)</p>
+</div></section>
+<section id="contact" class=""><div class="wrap">
+<h2>Contact</h2>
+<p><a href="mailto:sundharavadivelan2002@gmail.com">sundharavadivelan2002@gmail.com</a></p><p><a href="tel:+919176580769">+91 91765 80769</a></p><p>Erode, Tamil Nadu, India</p><p><a href="https://github.com/sundharavadivelan2002-Ransomeware">GitHub</a></p>
+</div></section>
+<footer>Sundharavadivelan P</footer>
+</body>
+</html>
